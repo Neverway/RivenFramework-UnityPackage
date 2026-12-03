@@ -23,6 +23,7 @@ namespace RivenFramework
 {
     [RequireComponent(typeof(ApplicationFontSetter))]
     [RequireComponent(typeof(ApplicationKeybinds))]
+    [RequireComponent(typeof(GI_LightShadowBudgetManager))]
     public class ApplicationSettings : MonoBehaviour
     {
         #region====================================( Variables )======================================================//
