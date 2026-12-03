@@ -57,6 +57,7 @@ namespace RivenFramework
             private float distanceFromAttachmentToView;
             private Vector3 targetPosition;
             private bool wasConnectedToAnchorPin;
+            private float lastToggleTime = -1f;
         #endregion
         #endregion
 
@@ -108,12 +109,16 @@ namespace RivenFramework
             {
                 // Check to see if an interaction trigger has activated us
                 var interaction = _other.GetComponent<VolumeTriggerInteraction>();
-                if (interaction)
-                {
-                    holdingPawn = interaction.owningPawn;
-                    attachmentPoint = holdingPawn.physObjectAttachmentPoint;
-                    ToggleHeld();
-                }
+                if (!interaction) return;
+                
+                // Avoid trying to toggle pickups multiple times within the same interaction
+                if (Mathf.Approximately(lastToggleTime, Time.fixedTime)) return;
+                lastToggleTime = Time.fixedTime;
+                
+                // Do the pickup thingy
+                holdingPawn = interaction.owningPawn;
+                attachmentPoint = holdingPawn.physObjectAttachmentPoint;
+                ToggleHeld();
             }
 
             private void OnDisable()
