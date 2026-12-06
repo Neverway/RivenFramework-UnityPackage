@@ -43,7 +43,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 4052480352256
-    m_Localized: Y gracias <i><u>a ti</u></i> por jugar nuestro juego<i>!</i>
+    m_Localized: "\xA1Y gracias <i><u>a ti</u></i> por jugar nuestro juego<i>!</i>"
     m_Metadata:
       m_Items: []
   - m_Id: 4219585617920
@@ -112,7 +112,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 6187599192064
-    m_Localized: Brillo
+    m_Localized: Resplandor
     m_Metadata:
       m_Items: []
   - m_Id: 6400254599168
@@ -248,7 +248,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 19065412706304
-    m_Localized: Apagar
+    m_Localized: Desactivado
     m_Metadata:
       m_Items: []
   - m_Id: 19065412706305
@@ -272,7 +272,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 19065412706310
-    m_Localized: "Extremo (Ciencia ficci\xF3n de los 90)"
+    m_Localized: "Extremo (anime de ciencia ficci\xF3n de los 90)"
     m_Metadata:
       m_Items: []
   - m_Id: 206471356416

@@ -31,7 +31,7 @@ namespace RivenFramework
             // Display
             [Tooltip("X-Width, Y-Height")] 
             public int targetResolution;
-            [Tooltip("0-Fullscreen, 1-Fullscreen Windowed, 2-Windowed, 3-Windowed Maximized")] [Range(0, 3)]
+            [Tooltip("0-Fullscreen, 1-Fullscreen Windowed, 2-Windowed, 3-Windowed Borderless")] [Range(0, 3)]
             public int windowMode;
             [Tooltip("Vertical sync")] public bool enableVysnc;
             [SettingsEntryInfo("Limit the 'Frames Per Second' to stay under this amount.")]

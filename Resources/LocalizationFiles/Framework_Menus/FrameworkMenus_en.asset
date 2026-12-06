@@ -419,6 +419,30 @@ MonoBehaviour:
     m_Localized: Controller Binding
     m_Metadata:
       m_Items: []
+  - m_Id: 253339798698545152
+    m_Localized: Joystick Look Sensitivity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253339882152611840
+    m_Localized: Mouse Look Sensitivity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253340091007979520
+    m_Localized: Speedrunner Mode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253340566042267648
+    m_Localized: Dynamic Bones
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253346633140752384
+    m_Localized: Enable Vsync
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253347277327126528
+    m_Localized: Max Shadow Casters
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

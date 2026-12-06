@@ -423,6 +423,30 @@ MonoBehaviour:
     m_Key: Loading_Varient_3
     m_Metadata:
       m_Items: []
+  - m_Id: 253339798698545152
+    m_Key: Settings_Gameplay_View_JoystickLookSensitivity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253339882152611840
+    m_Key: Settings_Gameplay_View_MouseLookSensitivity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253340091007979520
+    m_Key: Settings_Gameplay_Accessibility_SpeedrunnerMode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253340566042267648
+    m_Key: Settings_Graphics_Quality_DynamicBones
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253346633140752384
+    m_Key: Settings_Graphics_Display_EnableVsync
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253347277327126528
+    m_Key: Settings_Graphics_Quality_MaxShadowCasters
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

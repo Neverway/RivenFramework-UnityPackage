@@ -1,0 +1,428 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: FrameworkMenus_pt
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: pt
+  m_SharedData: {fileID: 11400000, guid: a0c347858c235e5d7bf0f2ce5c61182a, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 206471356416
+    m_Localized: Selecione um idioma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 474852286464
+    m_Localized: '*Os idiomas marcados podem estar incompletos ou ter sido traduzidos
+      automaticamente'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 538995777536
+    m_Localized: "Selecione um n\xEDvel de qualidade gr\xE1fica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 910107795456
+    m_Localized: "Veja a imagem abaixo para visualizar a apar\xEAncia"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1388753379328
+    m_Localized: Defina o volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1708405481472
+    m_Localized: "Ajuste o controle deslizante at\xE9 que o tique-taque esteja em
+      um volume confort\xE1vel"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1848587509760
+    m_Localized: Ajuste o brilho
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1937863270400
+    m_Localized: "Ajuste o controle deslizante at\xE9 que a imagem \xE0 esquerda
+      quase n\xE3o esteja vis\xEDvel"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2050643910656
+    m_Localized: Agradecemos!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2117303984128
+    m_Localized: "Op\xE7\xF5es adicionais e recursos de acessibilidade \nest\xE3o
+      dispon\xEDveis no menu de configura\xE7\xF5es."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2591470051328
+    m_Localized: Jogo Principal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3552024387584
+    m_Localized: "Cr\xE9ditos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3585297801216
+    m_Localized: "Configura\xE7\xF5es"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3638708068352
+    m_Localized: Sair
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3689970851840
+    m_Localized: Criado por
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3950139334656
+    m_Localized: Ajuda adicional
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4009350324224
+    m_Localized: Agradecimentos especiais
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4052480352256
+    m_Localized: "E agradecemos <i><u>a voc\xEA</u></i> por jogar nosso jogo<i>!</i>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4219585617920
+    m_Localized: "Cr\xE9ditos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4914703425536
+    m_Localized: "Gr\xE1ficos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4974400954368
+    m_Localized: "\xC1udio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5018780884992
+    m_Localized: Controles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5055908864000
+    m_Localized: Jogabilidade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5108551573504
+    m_Localized: "* Estas op\xE7\xF5es podem n\xE3o estar totalmente implementadas.
+      Desculpe! ~Liz"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5221579677696
+    m_Localized: Tela
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5312872898560
+    m_Localized: "Resolu\xE7\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5368871051264
+    m_Localized: Modo de janela
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5411241910272
+    m_Localized: Limite de FPS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5473867063296
+    m_Localized: Mostrar FPS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5517060005888
+    m_Localized: Qualidade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5578871463936
+    m_Localized: "Predefini\xE7\xE3o de qualidade"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6289994735616
+    m_Localized: "*Escala de resolu\xE7\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 900612831502336
+    m_Localized: "Qualidade de p\xF3s-processamento"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5721330999296
+    m_Localized: Qualidade das sombras
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5789631045632
+    m_Localized: Qualidade dos efeitos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5850024828928
+    m_Localized: Qualidade das texturas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5897441435648
+    m_Localized: Efeitos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6002148040704
+    m_Localized: Anti-aliasing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6114836406272
+    m_Localized: "Oclus\xE3o de ambiente"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6187599192064
+    m_Localized: Bloom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 900612835696640
+    m_Localized: Desfoque de movimento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6400254599168
+    m_Localized: "Mixagem de \xE1udio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6509453303808
+    m_Localized: Principal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6558526660608
+    m_Localized: "M\xFAsica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6609768472576
+    m_Localized: Efeitos sonoros
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6656245555200
+    m_Localized: Chat de voz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6703649579008
+    m_Localized: Falas dos personagens
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6759010197504
+    m_Localized: Ambiente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6794531758080
+    m_Localized: Menus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6827519959040
+    m_Localized: "Acessibilidade de \xE1udio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7274217529344
+    m_Localized: '*Visualizar efeitos sonoros'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7373484122112
+    m_Localized: '*Legendas'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7603122266112
+    m_Localized: "Somente di\xE1logos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7645484736512
+    m_Localized: Somente chat de voz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7709099745280
+    m_Localized: Tudo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7785972948992
+    m_Localized: "*Volume m\xEDnimo (dB)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8145240252416
+    m_Localized: "*Volume m\xE1ximo (dB)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8224869113856
+    m_Localized: "*Frequ\xEAncia m\xE1xima (kHz)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 900612835696641
+    m_Localized: "A\xE7\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 900612835696642
+    m_Localized: Mapeamento do teclado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 900612835696643
+    m_Localized: Mapeamento do controle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8396059631616
+    m_Localized: "Vis\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8534681378816
+    m_Localized: "Inverter vis\xE3o horizontal"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8585717669888
+    m_Localized: "Inverter vis\xE3o vertical"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8718396088320
+    m_Localized: "Velocidade de vis\xE3o horizontal"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8776629805056
+    m_Localized: "Velocidade de vis\xE3o vertical"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8830375616512
+    m_Localized: "Campo de vis\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8898264621056
+    m_Localized: Acessibilidade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8979424403456
+    m_Localized: Brilho
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9034084573184
+    m_Localized: Intensidade para daltonismo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9116792053760
+    m_Localized: Filtro para daltonismo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9256600788992
+    m_Localized: Protanopia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9322791100416
+    m_Localized: Deuteranopia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9397546180608
+    m_Localized: Tritanopia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13149976059904
+    m_Localized: "*Dispon\xEDvel apenas para alguns idiomas"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9541754740736
+    m_Localized: "Fonte amig\xE1vel para dislexia"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9709094887424
+    m_Localized: "*Reduzir efeitos estrobosc\xF3picos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9798177710080
+    m_Localized: '*Leitor de tela'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10003644080128
+    m_Localized: "Comunica\xE7\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10113790697472
+    m_Localized: Ocultar chat de texto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10166764756992
+    m_Localized: Ativar pressionar para falar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19065412706304
+    m_Localized: Desligado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19065412706305
+    m_Localized: "Retr\xF4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19065412706306
+    m_Localized: Baixo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19065412706307
+    m_Localized: "M\xE9dio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19065412706308
+    m_Localized: Alto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19065412706309
+    m_Localized: "Fant\xE1stico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19065412706310
+    m_Localized: "Extremo (anime de fic\xE7\xE3o cient\xEDfica dos anos 90)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10524027183104
+    m_Localized: Aplicar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10684069240832
+    m_Localized: "Redefinir configura\xE7\xF5es"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10739081732096
+    m_Localized: Voltar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11031185645568
+    m_Localized: Idioma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11090434383872
+    m_Localized: Pausado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11159212580864
+    m_Localized: Continuar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11195996626944
+    m_Localized: Reiniciar fase
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11243518091264
+    m_Localized: "Configura\xE7\xF5es"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11280847396864
+    m_Localized: Menu principal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11324191334400
+    m_Localized: Sair do jogo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12369168621568
+    m_Localized: Carregando
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12494553145344
+    m_Localized: Viajando de trem
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

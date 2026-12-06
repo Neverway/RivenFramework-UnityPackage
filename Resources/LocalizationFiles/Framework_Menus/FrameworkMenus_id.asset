@@ -72,7 +72,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 3638708068352
-    m_Localized: Berhenti
+    m_Localized: Keluar
     m_Metadata:
       m_Items: []
   - m_Id: 3689970851840
@@ -88,7 +88,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 4052480352256
-    m_Localized: Dan terima kasih <i><u>telah</u></i> memainkan game kami!</i>
+    m_Localized: Dan terima kasih <i><u>kamu</u></i> telah memainkan game kami<i>!</i>
     m_Metadata:
       m_Items: []
   - m_Id: 4219585617920
@@ -116,7 +116,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 5221579677696
-    m_Localized: Menampilkan
+    m_Localized: Tampilan
     m_Metadata:
       m_Items: []
   - m_Id: 5312872898560
@@ -168,7 +168,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 6187599192064
-    m_Localized: Bunga
+    m_Localized: Bloom
     m_Metadata:
       m_Items: []
   - m_Id: 6289994735616
@@ -180,7 +180,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 6509453303808
-    m_Localized: Menguasai
+    m_Localized: Utama
     m_Metadata:
       m_Items: []
   - m_Id: 6558526660608
@@ -244,7 +244,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 8396059631616
-    m_Localized: Melihat
+    m_Localized: Tampilan
     m_Metadata:
       m_Items: []
   - m_Id: 8534681378816
@@ -348,7 +348,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 11195996626944
-    m_Localized: Tingkat Mulai Ulang
+    m_Localized: Mulai Ulang Level
     m_Metadata:
       m_Items: []
   - m_Id: 11243518091264
