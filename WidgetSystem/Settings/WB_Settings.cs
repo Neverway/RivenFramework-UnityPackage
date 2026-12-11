@@ -73,12 +73,12 @@ namespace RivenFramework
                 widgetManager.AddWidget(graphicsWidget);
             }
 
-            public void RemoveSubwidgets()
+            public void RemoveSubwidgets(int _keepIndex = -1)
             {
-                Destroy(widgetManager.GetExistingWidget("WB_Settings_Graphics"));
-                Destroy(widgetManager.GetExistingWidget("WB_Settings_Audio"));
-                Destroy(widgetManager.GetExistingWidget("WB_Settings_Controls"));
-                Destroy(widgetManager.GetExistingWidget("WB_Settings_Gameplay"));
+                if (_keepIndex != 0) Destroy(widgetManager.GetExistingWidget("WB_Settings_Graphics"));
+                if (_keepIndex != 1) Destroy(widgetManager.GetExistingWidget("WB_Settings_Audio"));
+                if (_keepIndex != 2) Destroy(widgetManager.GetExistingWidget("WB_Settings_Controls"));
+                if (_keepIndex != 3) Destroy(widgetManager.GetExistingWidget("WB_Settings_Gameplay"));
             }
         #endregion
 
@@ -101,22 +101,22 @@ namespace RivenFramework
                         break;
                     case "buttonGraphics":
                         if (!widgetManager) widgetManager = GameInstance.Get<GI_WidgetManager>();
-                        RemoveSubwidgets();
+                        RemoveSubwidgets(0);
                         widgetManager.AddWidget(graphicsWidget);
                         break;
                     case "buttonAudio":
                         if (!widgetManager) widgetManager = GameInstance.Get<GI_WidgetManager>();
-                        RemoveSubwidgets();
+                        RemoveSubwidgets(1);
                         widgetManager.AddWidget(audioWidget);
                         break;
                     case "buttonControls":
                         if (!widgetManager) widgetManager = GameInstance.Get<GI_WidgetManager>();
-                        RemoveSubwidgets();
+                        RemoveSubwidgets(2);
                         widgetManager.AddWidget(controlsWidget);
                         break;
                     case "buttonGameplay":
                         if (!widgetManager) widgetManager = GameInstance.Get<GI_WidgetManager>();
-                        RemoveSubwidgets();
+                        RemoveSubwidgets(3);
                         widgetManager.AddWidget(gameplayWidget);
                         break;
                 }

@@ -423,6 +423,30 @@ MonoBehaviour:
     m_Localized: Viajando de trem
     m_Metadata:
       m_Items: []
+  - m_Id: 253339798698545152
+    m_Localized: "Sensibilidade da vis\xE3o com joystick"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253339882152611840
+    m_Localized: "Sensibilidade da vis\xE3o com mouse"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253340091007979520
+    m_Localized: Modo speedrunner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253340566042267648
+    m_Localized: "Ossos din\xE2micos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253346633140752384
+    m_Localized: "Ativar sincroniza\xE7\xE3o vertical"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253347277327126528
+    m_Localized: "M\xE1ximo de objetos que projetam sombras"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

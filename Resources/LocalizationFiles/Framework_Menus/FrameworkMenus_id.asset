@@ -419,6 +419,30 @@ MonoBehaviour:
     m_Localized: Pengikatan Pengontrol
     m_Metadata:
       m_Items: []
+  - m_Id: 253339798698545152
+    m_Localized: Sensitivitas Kamera Joystick
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253339882152611840
+    m_Localized: Sensitivitas Kamera Mouse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253340091007979520
+    m_Localized: Mode Speedrunner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253340566042267648
+    m_Localized: Tulang Dinamis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253346633140752384
+    m_Localized: Aktifkan VSync
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253347277327126528
+    m_Localized: Maksimum Objek Pembuat Bayangan
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

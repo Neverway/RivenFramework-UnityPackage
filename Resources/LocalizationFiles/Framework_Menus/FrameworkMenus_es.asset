@@ -423,6 +423,30 @@ MonoBehaviour:
     m_Localized: "Vinculaci\xF3n del controlador"
     m_Metadata:
       m_Items: []
+  - m_Id: 253339798698545152
+    m_Localized: Sensibilidad de mirada con joystick
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253339882152611840
+    m_Localized: "Sensibilidad de mirada con rat\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253340091007979520
+    m_Localized: Modo speedrunner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253340566042267648
+    m_Localized: "Huesos din\xE1micos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253346633140752384
+    m_Localized: "Activar sincronizaci\xF3n vertical"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 253347277327126528
+    m_Localized: "M\xE1ximo de objetos que proyectan sombras"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

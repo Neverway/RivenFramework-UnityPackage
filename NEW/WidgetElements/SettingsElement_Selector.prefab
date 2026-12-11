@@ -549,6 +549,32 @@ PrefabInstance:
       propertyPath: m_Name
       value: Text (---)
       objectReference: {fileID: 0}
+    - target: {fileID: 5212824297622440280, guid: 9135a41ca4dff3639906c6be6526ba8c,
+        type: 3}
+      propertyPath: m_Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5212824297622440280, guid: 9135a41ca4dff3639906c6be6526ba8c,
+        type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: a86cc77e296f8200082e03bb1b2ad382,
+        type: 3}
+    - target: {fileID: 5212824297622440280, guid: 9135a41ca4dff3639906c6be6526ba8c,
+        type: 3}
+      propertyPath: m_Color.b
+      value: 0.24912281
+      objectReference: {fileID: 0}
+    - target: {fileID: 5212824297622440280, guid: 9135a41ca4dff3639906c6be6526ba8c,
+        type: 3}
+      propertyPath: m_Color.g
+      value: 0.25908774
+      objectReference: {fileID: 0}
+    - target: {fileID: 5212824297622440280, guid: 9135a41ca4dff3639906c6be6526ba8c,
+        type: 3}
+      propertyPath: m_Color.r
+      value: 0.284
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

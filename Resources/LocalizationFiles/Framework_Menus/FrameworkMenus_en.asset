@@ -443,6 +443,30 @@ MonoBehaviour:
     m_Localized: Max Shadow Casters
     m_Metadata:
       m_Items: []
+  - m_Id: 254095379881349120
+    m_Localized: Press any button to rebind...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 254095820732059648
+    m_Localized: (Or wait {seconds} seconds to cancel)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 254814744599678976
+    m_Localized: Censor Harsh Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 254818840345923584
+    m_Localized: Input Device
+    m_Metadata:
+      m_Items: []
+  - m_Id: 254819070462218240
+    m_Localized: Output Device
+    m_Metadata:
+      m_Items: []
+  - m_Id: 254819202331136000
+    m_Localized: Input Volume
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
