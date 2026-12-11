@@ -15,6 +15,42 @@ MonoBehaviour:
   m_TableCollectionName: FrameworkMenus
   m_TableCollectionNameGuidString: a0c347858c235e5d7bf0f2ce5c61182a
   m_Entries:
+  - m_Id: 254095379881349120
+    m_Key: Settings_Controls_Rebinding_PressAnyButton
+    m_Metadata:
+      m_Items: []
+  - m_Id: 254095820732059648
+    m_Key: Settings_Controls_Rebinding_WaitSeconds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 254814744599678976
+    m_Key: Settings_Gameplay_Communication_CensorHarshLanguage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 254818840345923584
+    m_Key: Settings_Audio_Devices_InputDevice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 254819070462218240
+    m_Key: Settings_Audio_Devices_OutputDevice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 254819202331136000
+    m_Key: Settings_Audio_Devices_InputVolume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 255159131724664832
+    m_Key: Settings_Audio_Devices
+    m_Metadata:
+      m_Items: []
+  - m_Id: 255160858133745664
+    m_Key: Settings_Popup_Exit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 255161121926107136
+    m_Key: Generic_Discard
+    m_Metadata:
+      m_Items: []
   - m_Id: 253339798698545152
     m_Key: Settings_Gameplay_View_JoystickLookSensitivity
     m_Metadata:
@@ -445,30 +481,6 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 12708814970880
     m_Key: Loading_Varient_3
-    m_Metadata:
-      m_Items: []
-  - m_Id: 254095379881349120
-    m_Key: Settings_Controls_Rebinding_PressAnyButton
-    m_Metadata:
-      m_Items: []
-  - m_Id: 254095820732059648
-    m_Key: Settings_Controls_Rebinding_WaitSeconds
-    m_Metadata:
-      m_Items: []
-  - m_Id: 254814744599678976
-    m_Key: Settings_Gameplay_Communication_CensorHarshLanguage
-    m_Metadata:
-      m_Items: []
-  - m_Id: 254818840345923584
-    m_Key: Settings_Audio_Devices_InputDevice
-    m_Metadata:
-      m_Items: []
-  - m_Id: 254819070462218240
-    m_Key: Settings_Audio_Devices_OutputDevice
-    m_Metadata:
-      m_Items: []
-  - m_Id: 254819202331136000
-    m_Key: Settings_Audio_Devices_InputVolume
     m_Metadata:
       m_Items: []
   m_Metadata:

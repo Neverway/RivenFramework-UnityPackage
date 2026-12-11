@@ -447,6 +447,43 @@ MonoBehaviour:
     m_Localized: "M\xE1ximo de objetos que projetam sombras"
     m_Metadata:
       m_Items: []
+  - m_Id: 254095379881349120
+    m_Localized: "Pressione qualquer bot\xE3o para remapear..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 254095820732059648
+    m_Localized: (Ou aguarde {seconds} segundos para cancelar)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 254814744599678976
+    m_Localized: Censurar linguagem ofensiva
+    m_Metadata:
+      m_Items: []
+  - m_Id: 254818840345923584
+    m_Localized: Dispositivo de entrada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 254819070462218240
+    m_Localized: "Dispositivo de sa\xEDda"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 254819202331136000
+    m_Localized: Volume de entrada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 255159131724664832
+    m_Localized: "Dispositivos de \xE1udio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 255160858133745664
+    m_Localized: "<b>Voc\xEA tem altera\xE7\xF5es n\xE3o aplicadas!</b><br><size=36>Tem
+      certeza de que deseja sair sem salvar?</size>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 255161121926107136
+    m_Localized: Descartar
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

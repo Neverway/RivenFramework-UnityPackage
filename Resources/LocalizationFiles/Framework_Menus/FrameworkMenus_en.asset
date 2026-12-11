@@ -467,6 +467,19 @@ MonoBehaviour:
     m_Localized: Input Volume
     m_Metadata:
       m_Items: []
+  - m_Id: 255159131724664832
+    m_Localized: Audio Devices
+    m_Metadata:
+      m_Items: []
+  - m_Id: 255160858133745664
+    m_Localized: <b>You have unapplied changes!</b><br><size=36>Are you sure you
+      want to exit without saving?</size>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 255161121926107136
+    m_Localized: Discard
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

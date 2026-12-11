@@ -443,6 +443,43 @@ MonoBehaviour:
     m_Localized: Maksimum Objek Pembuat Bayangan
     m_Metadata:
       m_Items: []
+  - m_Id: 254095379881349120
+    m_Localized: Tekan tombol apa pun untuk mengikat ulang...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 254095820732059648
+    m_Localized: (Atau tunggu {seconds} detik untuk membatalkan)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 254814744599678976
+    m_Localized: Sensor Bahasa Kasar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 254818840345923584
+    m_Localized: Perangkat Masukan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 254819070462218240
+    m_Localized: Perangkat Keluaran
+    m_Metadata:
+      m_Items: []
+  - m_Id: 254819202331136000
+    m_Localized: Volume Masukan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 255159131724664832
+    m_Localized: Perangkat Audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 255160858133745664
+    m_Localized: <b>Anda memiliki perubahan yang belum diterapkan!</b><br><size=36>Yakin
+      ingin keluar tanpa menyimpan?</size>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 255161121926107136
+    m_Localized: Buang
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
